@@ -1,0 +1,1 @@
+Welcome to the wiki section of this repository. Since the website has basically everything, I'm using this mainly as a place to stash pictures that I want to be able to access, but you can also feel free to comment in the comments section.
