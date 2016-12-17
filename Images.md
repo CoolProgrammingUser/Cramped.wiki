@@ -1,1 +1,0 @@
-Here's where I'm stashing my images.
