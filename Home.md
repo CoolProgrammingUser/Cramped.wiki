@@ -1,1 +1,1 @@
-Welcome to the wiki section of this repository. Since the website has basically everything, I'm using this mainly as a place for other people to comment if they'd like.
+Welcome to the wiki section of this repository. Since the website has basically everything, I'm using this mainly as a place for other people to comment if they'd like. I'm pretty sure other people can add comments here (or more exactly, in the comments section) by editing this as long as they have a GitHub account, but if they can't... oops.
